@@ -109,6 +109,10 @@ notes, so review them before sharing.
 
 ## Current release
 
+[ScreenCard 1.5.1](https://github.com/loganpendragonmultiverse/screencard/releases/tag/v1.5.1) refreshes the static build and validation dependencies. The local library works without a token. Use your own TMDB token for connected searches.
+
+## Research notes
+
 Version 1.4.2 reports research-note save failures and keeps unsaved drafts across internal navigation, sorting and other rerenders in the open tab. Use **Retry saving note** after freeing storage. The last saved note stays unchanged until a write succeeds. Unsaved drafts are not included in research exports or backups; copy them before closing or reloading. A browser may warn before leaving, but tab/process termination can still lose an unsaved draft. This repair does not add synchronization or change token storage.
 
 Version 1.4.1 gives the saved comparison selector a visible, programmatically associated label, including on an empty comparison desk.
