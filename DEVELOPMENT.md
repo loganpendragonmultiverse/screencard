@@ -96,3 +96,7 @@ Keep volatile note drafts separate from persisted notes and exports. Input event
 Movie/TV search now includes Previous and Next page controls and the successful query's page number. A new search starts at page 1. The interface retains one page at a time and caps navigation at 500 pages. TMDB multi-search totals include people, so a page can contain no movie/TV titles while later pages remain available. Each query/page has a separate key in the existing bounded cache. Missing pagination fields in older cached responses safely expose only page 1.
 
 Failed requests retain the previous cards and page label for retry. Superseded requests cannot replace a newer search or the fictional offline demo. Search input survives rerenders. No accounts, provider credentials, permissions or export fields are added.
+
+## 1.5.1
+
+Build the static site with the locked Vite toolchain. Keep the TMDB token out of the build and deployment environment.

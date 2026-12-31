@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.5.1 - 2026-12-31
+
+- Update Vite, glob matching and the TypeScript validation toolchain.
+- Keep library data local and preserve the current results during a failed page request.
+
 ## 1.5.0 - 2026-10-23
 
 - Browse beyond the first search page with Previous/Next controls and an explicit page/query label.

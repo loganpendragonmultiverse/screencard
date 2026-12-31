@@ -93,3 +93,7 @@ Movie/TV search now includes Previous and Next page controls and the successful 
 Failed requests retain the previous cards and page label for retry. Superseded requests cannot replace a newer search or the fictional offline demo. Search input survives rerenders. No accounts, provider credentials, permissions or export fields are added.
 
 Before release, use fixture-only provider responses in Chromium, Firefox and WebKit at desktop/mobile widths: previous/next and final-page bounds; new-query reset; people-only intermediate page; a failed next page and retry; stale response after a newer query or demo; cached back-navigation; watchlist/compare controls on later pages. Keep all remote requests intercepted and use only synthetic tokens. Verify the exact release ZIP and deployed Pages assets. These fixtures do not establish new live-provider acceptance.
+
+## 1.5.1
+
+Run npm ci and npm run validate. Confirm that a failed second page retains the first results until a retry succeeds.
